@@ -45,7 +45,7 @@ Only uninterrupted open-play possessions culminating in a Leicester City goal we
 
 Each visualisation reconstructs an individual goal-ending possession sequence, incorporating numbered attacking actions, spatial coordinates, directional ball movements and relevant sequence-level metrics.
 
-The visualisations are available in the `visualizations` directory.
+The visualisations are available in the `Kante_Goal_Sequence_Graphics` directory.
 
 ## Technologies Used
 
